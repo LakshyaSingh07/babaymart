@@ -81,4 +81,4 @@ We have included `.env.example` files in each application directory. Please refe
 
 If you need help customizing this project or have any questions, please reach out!
 
-**Created with ❤️ by ReactBD**
+**Created with ❤️ by Lakshya**
